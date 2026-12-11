@@ -1,7 +1,7 @@
 # Get-WinEvent sorgu yöntemleri ölçümü
 
 Windows olay günlüğünü PowerShell ile sorgulamanın altı yolunu (Where-Object, FilterHashtable, FilterXPath, FilterXml, Get-EventLog ve doğrudan EventLogReader) aynı sorularla karşılaştıran betikler. Ölçümlerin anlatımı ve yorumları YapayKod'daki makalede:
-Makale: MAKALE_URL
+Makale: https://yapaykod.com/t/82
 
 Bu depo, makaledeki sayıları kendi bilgisayarında yeniden üretebilmen için var. Betikler yalnızca okur; hiçbir sistem ayarını değiştirmez, olay günlüğüne yazmaz.
 
