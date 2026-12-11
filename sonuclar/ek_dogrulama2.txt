@@ -1,0 +1,20 @@
+﻿=== 1) Levle anahtari 5.1 de hangi sorguya donusuyor
+Constructed structured query:
+<QueryList><Query Id="0" Path="system"><Select Path="system">*[([EventData[Data[@Name='Levle']='2']] or [UserData/*/Levle='2'])]</Select></Query></QueryList>.
+hata: NoMatchingEventsFound
+=== 2) Get-OlayHizli ile tum System gunlugunu gruplama suresi
+tur 1: 762 ms, 200 grup
+tur 2: 822 ms, 200 grup
+tur 3: 749 ms, 200 grup
+=== 3) Cokmeden onceki oturumda Hata/Kritik olaylar (17:23:58 - 17:28:04)
+
+TimeCreated        LogName   Id ProviderName                                              Level
+-----------        -------   -- ------------                                              -----
+5.12.2026 17:24:16 System  2042 Microsoft-Windows-Windows Firewall With Advanced Security     2
+5.12.2026 17:24:16 System  2042 Microsoft-Windows-Windows Firewall With Advanced Security     2
+5.12.2026 17:24:17 System    17 BTHUSB                                                        2
+5.12.2026 17:25:09 System    17 BTHUSB                                                        2
+5.12.2026 17:26:17 System  7023 Service Control Manager                                       2
+
+
+

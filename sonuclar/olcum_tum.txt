@@ -1,0 +1,8 @@
+
+Yontem                                Adet MedyanMs
+------                                ---- --------
+EventLogReader tum gunluk (mesajsiz) 24835    161,2
+EventLogReader tum gunluk (mesajli)  24835  21235,9
+
+
+

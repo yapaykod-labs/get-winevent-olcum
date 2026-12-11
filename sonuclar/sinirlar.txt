@@ -1,0 +1,20 @@
+﻿=== 1) FilterHashtable Id listesinin uzunlugu
+Hashtable, 22 Id -> 5 olay
+Hashtable, 23 Id -> 5 olay
+Hashtable, 24 Id -> NoMatchingEventsFound
+Hashtable, 30 Id -> NoMatchingEventsFound
+=== 2) Ayni listeyi elle XPath ile yazinca
+XPath, 23 Id -> 5 olay
+XPath, 24 Id -> Belirtilen sorgu geçersiz
+=== 3) Aralik ve parcalama ile ayni sonuc
+XPath araligi 7000-7050: 4400
+20'lik parcalarla Hashtable: 4400
+=== 4) Yonetici olmadan Security gunlugu
+Yonetici mi: False
+Hashtable: No events were found that match the specified selection criteria.
+-LogName: UnauthorizedAccessException: Yetkisiz bir işlem gerçekleştirme girişiminde bulunuldu.
+=== 5) 6008 olayindaki tarih metni
+Karakter kodlari: 200E 0035 002E 200E 0031 0032 002E 200E 0032 0030 0032 0036
+Parse: basarisiz
+Temizlenmis: 2026-12-05 17:24:14
+Olay kaydedilme zamani (acilis): 2026-12-05 17:28:19

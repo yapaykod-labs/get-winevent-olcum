@@ -1,0 +1,10 @@
+﻿PowerShell: 5.1.26100.10248
+Isletim: Microsoft Windows 11 Pro
+Surum: 10.0.26300.0
+Islemci: AMD Ryzen 9 7950X 16-Core Processor
+Kultur: tr-TR
+SystemKayit: 24833
+Tekrar: 7
+Tarih: 2026-12-11 04:45
+Disk: NVMe SSD
+Bellek: 32 GB

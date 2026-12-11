@@ -1,0 +1,90 @@
+[
+  {
+    "Senaryo": "A: 7 gun, Kritik+Hata",
+    "Yontem": "Where-Object",
+    "Adet": "85",
+    "MedyanMs": "22205,3",
+    "EnAzMs": "21875,3",
+    "EnCokMs": "22320,6"
+  },
+  {
+    "Senaryo": "A: 7 gun, Kritik+Hata",
+    "Yontem": "FilterHashtable",
+    "Adet": "85",
+    "MedyanMs": "68,7",
+    "EnAzMs": "67,8",
+    "EnCokMs": "70,2"
+  },
+  {
+    "Senaryo": "A: 7 gun, Kritik+Hata",
+    "Yontem": "FilterXPath",
+    "Adet": "85",
+    "MedyanMs": "68,4",
+    "EnAzMs": "68,2",
+    "EnCokMs": "70,8"
+  },
+  {
+    "Senaryo": "A: 7 gun, Kritik+Hata",
+    "Yontem": "Get-EventLog",
+    "Adet": "84",
+    "MedyanMs": "2191,4",
+    "EnAzMs": "2188,1",
+    "EnCokMs": "2202,8"
+  },
+  {
+    "Senaryo": "B: 41/1074/6008 tum gecmis",
+    "Yontem": "Where-Object",
+    "Adet": "48",
+    "MedyanMs": "22284,3",
+    "EnAzMs": "22144,3",
+    "EnCokMs": "22353,2"
+  },
+  {
+    "Senaryo": "B: 41/1074/6008 tum gecmis",
+    "Yontem": "FilterHashtable",
+    "Adet": "48",
+    "MedyanMs": "52,1",
+    "EnAzMs": "51,7",
+    "EnCokMs": "53,6"
+  },
+  {
+    "Senaryo": "B: 41/1074/6008 tum gecmis",
+    "Yontem": "FilterXPath",
+    "Adet": "48",
+    "MedyanMs": "52,6",
+    "EnAzMs": "51,6",
+    "EnCokMs": "53,5"
+  },
+  {
+    "Senaryo": "B: 41/1074/6008 tum gecmis",
+    "Yontem": "FilterXml",
+    "Adet": "48",
+    "MedyanMs": "47",
+    "EnAzMs": "46,1",
+    "EnCokMs": "48,4"
+  },
+  {
+    "Senaryo": "C: 113/114 (cok sonuc)",
+    "Yontem": "FilterHashtable (Get-WinEvent)",
+    "Adet": "7547",
+    "MedyanMs": "14526,3",
+    "EnAzMs": "14479,8",
+    "EnCokMs": "14656,5"
+  },
+  {
+    "Senaryo": "C: 113/114 (cok sonuc)",
+    "Yontem": "EventLogReader (mesajsiz)",
+    "Adet": "7547",
+    "MedyanMs": "174,9",
+    "EnAzMs": "159,4",
+    "EnCokMs": "218,3"
+  },
+  {
+    "Senaryo": "C: 113/114 (cok sonuc)",
+    "Yontem": "EventLogReader (mesajli)",
+    "Adet": "7547",
+    "MedyanMs": "14746,2",
+    "EnAzMs": "14675",
+    "EnCokMs": "14842,9"
+  }
+]

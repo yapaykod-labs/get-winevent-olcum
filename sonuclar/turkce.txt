@@ -1,0 +1,11 @@
+﻿--- Level ve LevelDisplayName eslesmesi
+1 -> Önemli (8 olay)
+2 -> Hata (248 olay)
+3 -> Uyarı (618 olay)
+--- Ingilizce adla filtre
+LevelDisplayName -eq 'Error': 0
+Level -eq 2           : 248
+--- Mesajda Ingilizce kelime aramak
+1074 olaylarindan Message -like '*restart*': 0 / 20
+1074 olaylarindan Message -like '*yeniden*': 16 / 20
+--- LevelDisplayName istisnasi veren saglayicilar
